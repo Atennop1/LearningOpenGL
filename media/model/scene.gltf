@@ -81,13 +81,13 @@
     "images" : [
         {
             "mimeType" : "image/png",
-            "name" : "170516_mia337_032122_600_200Kfaces_8192px_OBJ_normal",
-            "uri" : "170516_mia337_032122_600_200Kfaces_8192px_OBJ_normal.png"
+            "name" : "normal",
+            "uri" : "normal.png"
         },
         {
             "mimeType" : "image/jpeg",
-            "name" : "170516_mia337_032122_600_200Kfaces_8192px_OBJ_baseColor",
-            "uri" : "170516_mia337_032122_600_200Kfaces_8192px_OBJ_baseColor.jpg"
+            "name" : "baseColor",
+            "uri" : "baseColor.jpg"
         }
     ],
     "accessors" : [
